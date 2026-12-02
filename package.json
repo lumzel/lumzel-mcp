@@ -1,0 +1,13 @@
+{
+  "name": "lumzel-mcp",
+  "private": true,
+  "description": "Official Model Context Protocol (MCP) servers maintained by Lumzel.",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
